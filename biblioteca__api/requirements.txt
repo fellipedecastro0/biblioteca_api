@@ -1,0 +1,4 @@
+# Desenvolvido por: Fellipe de Castro Oliveira
+Flask==3.1.0
+Flask-JWT-Extended==4.7.1
+Werkzeug==3.1.3
